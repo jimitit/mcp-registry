@@ -1,1 +1,1 @@
-Docs: https://github.com/jimitit/radicalloop-mcp#readme
+Docs: https://github.com/radicalloop/radicalloop-mcp#readme
