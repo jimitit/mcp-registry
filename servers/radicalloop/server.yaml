@@ -1,0 +1,17 @@
+name: radicalloop
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: productivity
+  tags:
+    - productivity
+    - software-development
+    - remote
+about:
+  title: RadicalLoop
+  description: Explore RadicalLoop’s software and AI engineering services, browse case studies, check published pricing, and request a quote.
+  icon: https://github.com/radicalloop.png?size=400
+remote:
+  transport_type: streamable-http
+  url: https://mcp.radicalloop.com/mcp
